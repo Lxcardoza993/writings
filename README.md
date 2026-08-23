@@ -8,7 +8,7 @@
   我的域名叫 lxlynx.com,但我实在不喜欢猞猁这种动物。于是让一支多 agent 管线研究了 AI 公司 logo 的趋势和经典案例,生成了 30 个候选
 - **[CPA 模型池全量体检：80 个模型谁活着、谁聪明、谁在裸奔](https://blog.lxlynx.com/posts/cpa-model-pool-audit-smart-model-ranking/)** — 2026-08-23
   对本地模型网关里全部 80 个模型做可用性探测,再用'现场生成代码真跑取真值'的新颖题防背题实测,结合公开榜单交叉验证,给出可用的聪明模型排序和看 benchm
-- **[ERP 市场调研、创业路线与软著申请实操:一次完整的研究记录](https://blog.lxlynx.com/posts/erp-market-research-route-b-and-software-copyright-2026/)** — 2026-08-23
+- **[ERP 市场调研、创业路线与软著申请实操:一次完整的研究记录](https://blog.lxlynx.com/posts/erp-market-research-route-b-and-software-copy/)** — 2026-08-23
   从「中国电商大卖家到底在用什么 ERP」出发,用多代理对抗核查做市场调研,查清五大平台开放 API 门槛后选定 ERPNext 二开路线,最后落到软著申请材料清
 - **[GitHub 粉丝榜上没有明星:3.5亿账号里,谁的关注者最多?](https://blog.lxlynx.com/posts/github-follower-leaderboard-non-celebrity/)** — 2026-08-23
   我用 GitHub API 把粉丝数过万的 356 个真实用户全部拉了一遍,排除 Linus Torvalds 这类行业传奇和公司马甲号之后,发现粉丝最多的普通
@@ -25,3 +25,5 @@
 
 I write about data research, open source, and the funny side of tech. 🧋
 More on my [GitHub profile](https://github.com/Lxcardoza993).
+
+📊 Also have a look at my [github-follower-dataset](https://github.com/Lxcardoza993/github-follower-dataset) — the 356-user dataset behind the follower leaderboard essay.
